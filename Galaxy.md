@@ -25,11 +25,16 @@ You should not use Galaxy if:
 ```
 
 # Deploying
-This is basically the same as `meteor deploy`, but prepended with 
+This is basically the same as `meteor deploy`, but prepended with `DEPLOY_HOSTNAME=galaxy.meteor.com`. So:
+```sh
+DEPLOY_HOSTNAME=galaxy.meteor.com meteor deploy [your-app].meteorapp.com --settings settings.json
+```
+The `settings.json` is mandatory. Ok, so it should be up -- head to [Galaxy](https://galaxy.meteor.com) to check it out. If it's not there...
 
 # Transfer to organization
-```
-DEPLOY_HOSTNAME=galaxy.meteor.com meteor authorized rppt.meteorapp.com --add dtr
+If you have an individual developer account, you'll probably have to transfer the app to the DTR organization. To do so:
+```sh
+DEPLOY_HOSTNAME=galaxy.meteor.com meteor authorized [your-app].meteorapp.com --add dtr
 ```
 
 # Adding people to the DTR organizational account
