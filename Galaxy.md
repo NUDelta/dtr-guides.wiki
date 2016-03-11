@@ -37,5 +37,8 @@ If you have an individual developer account, you'll probably have to transfer th
 DEPLOY_HOSTNAME=galaxy.meteor.com meteor authorized [your-app].meteorapp.com --add dtr
 ```
 
+# Configuring DNS
+If you've got your own domain, look at [this article](https://galaxy.meteor.com/help/configuring-dns). Very basically, the recommended practice is to set a CNAME record pointing to `galaxy-ingress.meteor.com` for the www/ host, and redirect all traffic to www/.
+
 # Adding people to the DTR organizational account
 Open up the [DTR Galaxy Account Management Page](https://galaxy.meteor.com/dtr/manage), click "Change" in the top right. Find "dtr" in the list, hit "edit members", then add the person's username.
