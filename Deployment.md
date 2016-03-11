@@ -1,1 +1,0 @@
-Here are some guides on deploying your apps for DTR.
