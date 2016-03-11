@@ -9,7 +9,7 @@ You should not use Galaxy if:
  * You're not building a Meteor app
  
 # Pre-Deployment
-1. Make sure you're a part of the [DTR Galaxy Account](https://galaxy.meteor.com/dtr). If not, ask Kevin or Haoqi to add you. If Haoqi doesn't know how, direct him to this guide and give him your Meteor username (`meteor whoami` in terminal).
+1. Make sure you're a part of the [DTR Galaxy Account](https://galaxy.meteor.com/dtr). If not, ask anyone in it (e.g. Kevin or Haoqi) to add you. If someone doesn't know how, direct them to this guide with your Meteor username (`meteor whoami` in terminal).
 2. Find cloud MongoDB hosting. I'd recommend signing up for a [mLab](https://mlab.com) and getting a free instance. To do so, click "Create New". For "Cloud Provider", AWS US-East is probably best, but doesn't really matter -- just get something in the US, since that's where the Meteor app will be. For "Plan", the free one is the first under "Single-node". Click on the one you've now created, and add a user -- you'll be using this username and password later, not the one you originally signed up for mLabs with. Take note of the part at the top with the URL -- you'll need it for below and to connect to your `mongo` shell directly.
 3. Acquire a domain name or find a free `<your-app>.meteorapp.com` domain (these replace the former `<your-app>.meteor.com`. I'm not sure there's a good way to check if it's taken besides just visiting these urls.
 4. Create a `settings.json` in the root of your Meteor project as follows:
