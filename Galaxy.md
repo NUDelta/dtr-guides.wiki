@@ -17,7 +17,7 @@ You should not use Galaxy if:
 {
     "galaxy.meteor.com": {
         "env": {
-            "ROOT_URL": "[your-app].meteor.com",
+            "ROOT_URL": "http://[your-app].meteor.com",
             "MONGO_URL": "mongodb://<username>:<password>@<mongodb-url>"
         }
     }
